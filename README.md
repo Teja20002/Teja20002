@@ -12,7 +12,7 @@
 ---
 
 ### About
-Pre-Con / Post-Con Manager at a general contractor in Memphis, TN.
+Construction Systems Analyst at a general contractor in Memphis, TN.
 I turn real jobsite problems — scheduling, cost tracking, document control — into working software.
 
 - 🎓 M.S. in Management Information Systems, University of Memphis
